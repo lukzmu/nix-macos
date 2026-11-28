@@ -67,11 +67,11 @@ in {
       DisableConsoleAccess = true;
       GuestEnabled = false;
       LoginwindowText = "Hello there!";
-      PowerOffDisabledWhileLoggedIn = true;
-      RestartDisabled = true;
-      RestartDisabledWhileLoggedIn = true;
+      PowerOffDisabledWhileLoggedIn = false;
+      RestartDisabled = false;
+      RestartDisabledWhileLoggedIn = false;
       ShutDownDisabled = false;
-      ShutDownDisabledWhileLoggedIn = true;
+      ShutDownDisabledWhileLoggedIn = false;
       SleepDisabled = true;
     };
     menuExtraClock = {
