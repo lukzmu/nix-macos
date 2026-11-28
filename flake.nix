@@ -18,52 +18,17 @@
     home-manager,
     nixvim,
   }: let
-    lib = nixpkgs.lib;
-
-    mkDarwin = {
-      hostName,
-      system,
-      username,
-      userHome,
-      profiles,
-      flakeRoot ? "${userHome}/Developer/projects/lukzmu/nix-macos",
-    }:
-      nix-darwin.lib.darwinSystem {
-        specialArgs = {
-          inherit inputs hostName system username userHome profiles flakeRoot;
-        };
-        modules = [
-          ./modules/darwin/core.nix
-          ./modules/darwin/system.nix
-          ./modules/darwin/containers.nix
-          ./modules/apps
-          ./hosts/${hostName}
-
-          home-manager.darwinModules.home-manager
-          ({pkgs, ...}: {
-            users.users.${username} = {
-              home = userHome;
-              shell = pkgs.zsh;
-            };
-            home-manager.useGlobalPkgs = true;
-            home-manager.backupFileExtension = "backup";
-            home-manager.extraSpecialArgs = {
-              inherit inputs hostName system username userHome profiles flakeRoot;
-            };
-            home-manager.users.${username} = import ./home.nix;
-          })
-        ];
-      };
+    mylib = import ./lib {inherit inputs;};
   in {
     darwinConfigurations = {
-      terra = mkDarwin {
+      terra = mylib.mkDarwin {
         hostName = "terra";
         system = "aarch64-darwin";
         username = "lukzmu";
         userHome = "/Users/lukzmu";
         profiles = ["base" "dev" "personal" "gaming" "ai"];
       };
-      luna = mkDarwin {
+      luna = mylib.mkDarwin {
         hostName = "luna";
         system = "aarch64-darwin";
         username = "lukasz.zmudzinski@stxnext.pl";

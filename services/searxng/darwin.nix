@@ -17,16 +17,13 @@
       "/sbin"
     ];
 
-    # Watchdog that keeps the podman machine and the searxng container running.
     script = ''
-      SEARXNG_DIR="${flakeRoot}/containers/searxng"
+      SEARXNG_DIR="${flakeRoot}/services/searxng"
 
       log() {
         echo "[$(date '+%Y-%m-%d %H:%M:%S')] searxng: $*"
       }
 
-      # The podman engine is only reachable while the machine is running;
-      # make sure it exists and is up.
       ensure_machine() {
         podman info >/dev/null 2>&1 && return 0
         if [ -z "$(podman machine list --format '{{.Name}}' 2>/dev/null)" ]; then
@@ -41,7 +38,6 @@
       }
 
       while :; do
-        # Homebrew packages may not be installed yet.
         command -v podman >/dev/null 2>&1 || {
           log "podman not installed yet; retrying in 60s"
           sleep 60
@@ -49,7 +45,6 @@
         }
 
         if ensure_machine; then
-          # podman ps lists running containers only; 'up -d' is idempotent.
           podman ps --format '{{.Names}}' | grep -qx searxng || {
             log "searxng is not running; starting it"
             (cd "$SEARXNG_DIR" && podman-compose up -d)

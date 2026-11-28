@@ -19,6 +19,7 @@
     shellAliases = {
       lg = "lazygit";
       img = "wezterm imgcat";
+      orion = "sh ~/.pi/run.sh"; # TODO: Move into Orion flake
     };
 
     initContent = ''

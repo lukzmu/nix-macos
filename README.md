@@ -7,7 +7,7 @@ This repository holds code for my Nix + Home Manager configuration for MacOS. Th
 - Structure for adding more hosts easily,
 - Nix and Homebrew package systems.
 
-![Screenshot](.github/screenshot.png)
+![Screenshot](docs/screenshot.png)
 
 ## Requirements
 
@@ -46,19 +46,6 @@ Examples: `mise run switch terra` or `mise run switch luna`.
 | --- | --- | --- | --- | --- |
 | `terra` | MacBook Pro | `aarch64-darwin` | `lukzmu`                       | `base`, `ai`, `dev`, `personal`, `gaming` |
 | `luna`  | MacBook Air | `aarch64-darwin` | `lukasz.zmudzinski@stxnext.pl` | `base`, `dev`, `work`               |
-
-## Repository Layout (What Is Defined Where)
-
-| Path | What it defines |
-| --- | --- |
-| `flake.nix` | Main flake entrypoint: inputs, hosts, and enabled profiles. |
-| `home.nix` | Home Manager entrypoint for user-level configuration. |
-| `hosts/` | Host-specific macOS settings, identities, and overrides. |
-| `modules/darwin/` | Shared nix-darwin baseline settings. |
-| `modules/apps/` | Package/application definitions (Nix + Homebrew) by profile. |
-| `modules/home/profiles/` | Profile definitions used by Home Manager (`base`, `dev`, etc.). |
-| `modules/home/programs/` | Program-specific user configs (shell, git, editor, terminal). |
-| `modules/home/theme/` | Theme and wallpaper-related configuration. |
 
 ## Known issues
 

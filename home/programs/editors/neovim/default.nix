@@ -18,5 +18,5 @@
 
   xdg.configFile."nvim".source =
     config.lib.file.mkOutOfStoreSymlink
-    "${flakeRoot}/modules/home/programs/editors/neovim/config";
+    "${flakeRoot}/home/programs/editors/neovim/config";
 }
