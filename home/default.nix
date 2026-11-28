@@ -13,6 +13,7 @@ in {
   imports =
     [
       ./programs
+      ./themes
     ]
     ++ profileModules "home" profiles;
 
