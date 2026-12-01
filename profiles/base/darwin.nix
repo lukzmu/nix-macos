@@ -10,7 +10,6 @@
       "mole"
       "onefetch"
       "starship"
-      "tree"
       "zsh"
     ];
     casks = [
