@@ -13,7 +13,6 @@ in {
       };
     };
     dock = {
-      autohide = false;
       launchanim = false;
       show-process-indicators = true;
       show-recents = false;

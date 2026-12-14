@@ -18,7 +18,6 @@ in {
       };
     };
     dock = {
-      autohide = false;
       dashboard-in-overlay = true;
       launchanim = false;
       minimize-to-application = true;

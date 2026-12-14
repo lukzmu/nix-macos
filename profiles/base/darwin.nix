@@ -14,7 +14,9 @@
     ];
     casks = [
       "obsidian"
-      "rectangle"
+      "omniwm"
     ];
   };
+
+  system.defaults.dock.autohide = true;
 }
