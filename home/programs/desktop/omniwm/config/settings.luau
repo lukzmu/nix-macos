@@ -1384,7 +1384,7 @@ local settings: OmniWMSettings = {
         solidBlackBackground = false,
         systemStatsButton = false,
         transparentBackground = false,
-        windowLevel = "normal",
+        windowLevel = "popup",
         xOffset = 0,
         yOffset = 0,
     },
