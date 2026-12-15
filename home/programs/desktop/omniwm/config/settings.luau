@@ -203,7 +203,6 @@ local settings: OmniWMSettings = {
         updateChecksEnabled = true,
         workspaceAutoBackAndForth = false,
         workspaceSwitchWrapAround = false,
-        language = "en",
     },
     gestures = {
         dwindleGroupDragAcrossDisplays = "group",
