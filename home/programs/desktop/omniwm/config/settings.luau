@@ -114,7 +114,7 @@ local settings: OmniWMSettings = {
             red = 0.060152456164360046,
         },
         enabled = true,
-        width = 1,
+        width = 1.5,
         glow = {
             enabled = false,
             opacity = 0.6,
@@ -1403,24 +1403,6 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "2",
-        },
-        {
-            displayName = "❤️",
-            id = "5953F2BF-A378-4266-91B2-287174C4FA4D",
-            layoutType = "niri",
-            monitorAssignment = {
-                type = "secondary",
-            },
-            name = "6",
-        },
-        {
-            displayName = "🚀",
-            id = "A7D5E104-6985-4516-8ED5-07F144F2A33D",
-            layoutType = "niri",
-            monitorAssignment = {
-                type = "secondary",
-            },
-            name = "7",
         },
     },
     monitors = {
