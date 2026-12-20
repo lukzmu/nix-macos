@@ -12,8 +12,5 @@
       "starship"
       "zsh"
     ];
-    casks = [
-      "rectangle"
-    ];
   };
 }
