@@ -4,7 +4,7 @@ return {
     config = function(_)
         require("lualine").setup({
             options = {
-                theme = "github_dark_default",
+                theme = "github_light_default",
             },
         })
     end,

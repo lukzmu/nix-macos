@@ -2,7 +2,7 @@
 
 This repository holds code for my Nix + Home Manager configuration for MacOS. This configuration is created for my personal purposes, but you are free to experiment and set up your own environments with it. Some of the features that it brings to the table:
 
-- Complete dev setup with wezterm, neovim, and more,
+- Complete dev setup with ghostty, neovim, and more,
 - MacOS customizations and theming,
 - Structure for adding more hosts easily,
 - Nix and Homebrew package systems.

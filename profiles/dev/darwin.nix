@@ -6,12 +6,13 @@
       "lazygit"
       "mise"
       "node"
-      "podman"
-      "podman-compose"
       "ripgrep"
     ];
     casks = [
       "ghostty"
     ];
+    masApps = {
+      "Xcode" = 497799835;
+    };
   };
 }

@@ -11,6 +11,6 @@ return {
 	},
 	config = function(_, opts)
 		require("github-theme").setup(opts)
-		vim.cmd.colorscheme("github_dark_default")
+		vim.cmd.colorscheme("github_light_default")
 	end,
 }

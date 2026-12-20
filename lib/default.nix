@@ -44,7 +44,6 @@ in {
         [
           ../system/common/nix.nix
           ../system/darwin
-          ../services/searxng/darwin.nix
         ]
         ++ profileModules "darwin" profiles
         ++ [

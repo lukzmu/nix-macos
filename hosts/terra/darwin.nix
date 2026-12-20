@@ -31,13 +31,21 @@ in {
       tilesize = 32;
       persistent-apps = [
         "/System/Applications/Home.app"
-        "/Applications/Brave Browser.app"
+        "/Applications/Safari.app"
         "/System/Applications/Calendar.app"
         "/System/Applications/Mail.app"
-        "/Applications/Obsidian.app"
+        "/System/Applications/Notes.app"
         "/System/Applications/Messages.app"
-        "/Applications/Signal.app"
+        "/System/Applications/FaceTime.app"
         "/Applications/Ghostty.app"
+        "/Applications/Discord.app"
+        "/Applications/Battle.net.app"
+        "/Applications/CurseForge.app"
+        "/Applications/GOG Galaxy.app"
+        "/Applications/Steam.app"
+        "/System/Applications/Photos.app"
+        "/System/Applications/Music.app"
+        "/System/Applications/Podcasts.app"
       ];
       wvous-br-corner = 1; # Disable new note in corner
     };

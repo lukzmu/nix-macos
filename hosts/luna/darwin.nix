@@ -20,7 +20,6 @@ in {
       tilesize = 32;
       persistent-apps = [
         "/Applications/Google Chrome.app"
-        "/Applications/Obsidian.app"
         "/Applications/DBeaver.app"
         "/Applications/Slack.app"
         "/Applications/Ghostty.app"
@@ -37,7 +36,7 @@ in {
     };
     menuExtraClock.Show24Hour = true;
     NSGlobalDomain = {
-      AppleInterfaceStyle = "Dark";
+      AppleInterfaceStyle = null;
       ApplePressAndHoldEnabled = false;
       AppleShowAllExtensions = false;
       AppleShowAllFiles = true;

@@ -13,7 +13,6 @@
       "zsh"
     ];
     casks = [
-      "obsidian"
       "rectangle"
     ];
   };
