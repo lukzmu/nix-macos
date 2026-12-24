@@ -2,8 +2,7 @@
   homebrew = {
     enable = true;
     casks = [
-      "brave-browser"
-      "signal"
+      "obsidian" # TODO: remove after migrating notes to other apps
     ];
     masApps = {
       "Amphetamine" = 937984704;

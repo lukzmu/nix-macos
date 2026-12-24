@@ -9,8 +9,6 @@
       "mas"
       "mole"
       "onefetch"
-      "starship"
-      "zsh"
     ];
   };
 }

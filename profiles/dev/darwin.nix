@@ -5,7 +5,6 @@
       "git"
       "lazygit"
       "mise"
-      "node"
       "ripgrep"
     ];
     casks = [
