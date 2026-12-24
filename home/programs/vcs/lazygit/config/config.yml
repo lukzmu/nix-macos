@@ -8,11 +8,7 @@ gui:
 notARepository: quit
 os:
   copyToClipboardCmd: "pbcopy"
-  edit: "nvim {{filename}}"
-  editAtLine: "nvim +{{line}} {{filename}}"
-  editAtLineAndWait: "nvim +{{line}} {{filename}}"
-  open: "nvim {{filename}}"
-  openDirInEditor: "nvim {{dir}}"
+  editPreset: "nvim"
   openLink: "open {{link}}"
   readFromClipboardCmd: "pbpaste"
   shellFunctionsFile: "~/.zshrc"
