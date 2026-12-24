@@ -13,7 +13,16 @@
     initContent = ''
       ${builtins.readFile ./completion.zsh}
       eval "$(/opt/homebrew/bin/brew shellenv)"
-      export PATH="$HOME/.local/bin:$PATH"
+
+      typeset -U path
+      path=(
+        $HOME/.local/bin
+        $HOME/.nix-profile/bin
+        /etc/profiles/per-user/$USER/bin
+        /run/current-system/sw/bin
+        /nix/var/nix/profiles/default/bin
+        $path
+      )
     '';
   };
 

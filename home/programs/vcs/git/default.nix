@@ -1,6 +1,7 @@
 {...}: {
   programs.git = {
     enable = true;
+    package = null; # git binary comes from Homebrew (profiles/dev/darwin.nix)
 
     settings = {
       user = {
