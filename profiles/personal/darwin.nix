@@ -2,7 +2,9 @@
   homebrew = {
     enable = true;
     casks = [
+      "claude"
       "obsidian" # TODO: remove after migrating notes to other apps
+      "signal"
     ];
     masApps = {
       "Amphetamine" = 937984704;

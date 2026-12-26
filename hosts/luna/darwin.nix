@@ -37,6 +37,7 @@ in {
     menuExtraClock.Show24Hour = true;
     NSGlobalDomain = {
       AppleInterfaceStyle = null;
+      AppleIconAppearanceTheme = "ClearLight";
       ApplePressAndHoldEnabled = false;
       AppleShowAllExtensions = false;
       AppleShowAllFiles = true;

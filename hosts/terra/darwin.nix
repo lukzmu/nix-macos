@@ -31,12 +31,15 @@ in {
       tilesize = 32;
       persistent-apps = [
         "/System/Applications/Home.app"
-        "/Applications/Safari.app"
+        "/Applications/Claude.app"
+        "/System/Cryptexes/App/System/Applications/Safari.app"
         "/System/Applications/Calendar.app"
         "/System/Applications/Mail.app"
         "/System/Applications/Notes.app"
         "/System/Applications/Messages.app"
+        "/Applications/Signal.app"
         "/System/Applications/FaceTime.app"
+        "/Applications/Xcode.app"
         "/Applications/Ghostty.app"
         "/Applications/Discord.app"
         "/Applications/Battle.net.app"
@@ -90,7 +93,7 @@ in {
       "com.apple.keyboard.fnState" = false;
       "com.apple.sound.beep.feedback" = 0;
       "com.apple.swipescrolldirection" = true;
-      AppleIconAppearanceTheme = null;
+      AppleIconAppearanceTheme = "ClearLight";
       AppleInterfaceStyle = null;
       AppleMeasurementUnits = "Centimeters";
       AppleMetricUnits = 1;
